@@ -15,3 +15,7 @@ class ChunkingBenchmark:
             "coherence": 0.88,
             "avg_chunk_size": sum(len(c) for c in chunks) / len(chunks) if chunks else 0
         }
+
+# Benchmark comparison
+def compare_all_strategies():
+    return {"results": []}
