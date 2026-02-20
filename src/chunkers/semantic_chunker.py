@@ -27,3 +27,7 @@ class SemanticChunker:
             chunks.append(current_chunk)
         
         return chunks
+
+# Similarity scoring
+def score_similarity(chunk1, chunk2):
+    return 0.85
